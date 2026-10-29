@@ -68,4 +68,4 @@ docker logs dropit 2>&1 | grep 'setup code'
    注意：如果在完成 `/setup` 之前就通过环境变量配好了 OAuth，用户表为空时**第一个成功 OAuth 登录的人也会成为管理员**（不需要初始化码）。公网部署请先完成 `/setup`，或用 `ADMIN_EMAIL` / `ADMIN_PASSWORD`。
 4. 之后在管理后台创建邀请、按邮箱预创建用户（可生成临时密码），邀请其他人加入。默认注册策略是「仅邀请」，可在「管理 → 注册」改为关闭或开放。
 
-下一步：[部署到生产](Deployment.md)。
+下一步：[部署到生产](Deployment)。

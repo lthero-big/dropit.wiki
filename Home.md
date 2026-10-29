@@ -13,16 +13,22 @@ dropit 是一个自托管的跨设备云剪贴板：在一台设备上粘贴文�
 | 管理 | 用户、邀请、令牌、运行时限额（即时生效 + 审计） |
 | 运维 | 单进程 Node + SQLite（WAL）+ 本地磁盘；单 Docker 镜像；`/healthz` |
 
+## 截图
+
+![dropit 剪贴板](https://raw.githubusercontent.com/lthero-big/dropit/main/docs/screenshots/board-light.png)
+
+更多截图（深色主题、分享、临时房间、管理后台、手机端）见仓库 [README](https://github.com/lthero-big/dropit#截图)。截图均为虚构示例数据。
+
 ## 从这里开始
 
-- 第一次使用：[快速开始](Getting-Started.md)
-- 部署到服务器：[部署](Deployment.md) 与 [配置](Configuration.md)
-- 日常使用：[使用指南](User-Guide.md)、[命令行](CLI.md)
-- 集成与二次开发：[API 概览](API.md)、[架构](Architecture.md)、[开发与贡献](Development.md)
+- 第一次使用：[快速开始](Getting-Started)
+- 部署到服务器：[部署](Deployment) 与 [配置](Configuration)
+- 日常使用：[使用指南](User-Guide)、[命令行](CLI)
+- 集成与二次开发：[API 概览](API)、[架构](Architecture)、[开发与贡献](Development)
 
 ## 项目信息
 
 - 源码：<https://github.com/lthero-big/dropit>
 - 镜像：[`lthero1/dropit`](https://hub.docker.com/r/lthero1/dropit)（`latest` 及按提交号的标签）
 - 运行要求：Node.js 22+（源码）或 Docker
-- 许可证：[GNU AGPL-3.0-only](https://github.com/lthero-big/dropit/blob/main/LICENSE)（可商用；修改后对外提供网络服务须公开源码，详见 [常见问题](FAQ.md)）
+- 许可证：[GNU AGPL-3.0-only](https://github.com/lthero-big/dropit/blob/main/LICENSE)（可商用；修改后对外提供网络服务须公开源码，详见 [常见问题](FAQ)）
